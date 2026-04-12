@@ -1,0 +1,99 @@
+{
+  "seriesId": "business-hacks",
+  "seriesName": "Business Hacks",
+  "playlistName": "Business Hacks \u2014 Shorts",
+  "playlistId": "",
+  "accentColor": "#06d6a0",
+  "icon": "BIZ",
+  "channelName": "AI for Small Business",
+  "categoryId": "28",
+  "defaultTags": [
+    "business hacks",
+    "small business tips",
+    "entrepreneur tips",
+    "marketing hacks",
+    "grow your business"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "topic": "The #1 Reason Small Businesses Fail (And How AI Fixes It)",
+      "status": "posted",
+      "postedAt": "2026-04-02T10:01:51.890351",
+      "projectId": "short-1775138405556",
+      "url": "https://www.youtube.com/watch?v=xjDeo1AIwFo"
+    },
+    {
+      "episode": 2,
+      "topic": "3 Things Your Website Is Missing That Cost You Customers",
+      "status": "posted",
+      "postedAt": "2026-04-07T10:01:36.000444",
+      "projectId": "short-1775570401587",
+      "url": "https://www.youtube.com/watch?v=P-edWjD_uXM"
+    },
+    {
+      "episode": 3,
+      "topic": "How to Get 5-Star Reviews on Autopilot",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 4,
+      "topic": "Your Competitors' Secret Weapon Costs $0",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 5,
+      "topic": "Stop Wasting Money on Ads That Don't Convert",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 6,
+      "topic": "The AI Tool That Turns 1 Blog Post Into 30 Social Posts",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 7,
+      "topic": "Why Your Google Business Profile Is Losing You Customers",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 8,
+      "topic": "This 5-Minute Morning Routine Doubled My Client's Revenue",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 9,
+      "topic": "The Biggest Marketing Mistake Small Businesses Make in 2026",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 10,
+      "topic": "How to Beat Big Brands With a $0 Marketing Budget",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    }
+  ]
+}

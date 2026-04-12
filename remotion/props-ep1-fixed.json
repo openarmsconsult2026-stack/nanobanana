@@ -1,0 +1,1267 @@
+{
+  "timeline": {
+    "version": 1,
+    "totalDuration": 95.47491666666667,
+    "framesPerSecond": 30,
+    "tracks": [
+      {
+        "id": "track-video",
+        "type": "video",
+        "label": "Video",
+        "clips": [
+          {
+            "id": "clip-0-0",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 11.5,
+            "endTime": 17.2055,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Custom Instructions: Your AI's Foundation (1/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch0.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-0-1",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 17.2055,
+            "endTime": 22.911,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Custom Instructions: Your AI's Foundation (2/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch1.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-0",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 24.411,
+            "endTime": 31.0365,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Content Templates: Boost Daily Productivity (1/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch10.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-1",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 31.0365,
+            "endTime": 37.662,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Content Templates: Boost Daily Productivity (2/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch11.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-0",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 39.162,
+            "endTime": 47.5075,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Email Drafting: Faster Customer Service (1/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch20.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-1",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 47.5075,
+            "endTime": 55.853,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Email Drafting: Faster Customer Service (2/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch21.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-3-0",
+            "sceneIndex": 3,
+            "trackId": "track-video",
+            "startTime": 57.352999999999994,
+            "endTime": 63.598479166666664,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI Tool Integration for SMBs (1/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch30.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-3-1",
+            "sceneIndex": 3,
+            "trackId": "track-video",
+            "startTime": 63.598479166666664,
+            "endTime": 69.84395833333333,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI Tool Integration for SMBs (2/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch31.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-4-0",
+            "sceneIndex": 4,
+            "trackId": "track-video",
+            "startTime": 71.34395833333333,
+            "endTime": 78.9094375,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Best Practices: Review and Refine (1/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch40.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-4-1",
+            "sceneIndex": 4,
+            "trackId": "track-video",
+            "startTime": 78.9094375,
+            "endTime": 86.47491666666667,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Best Practices: Review and Refine (2/2)",
+            "imageUrl": "/generated/ads/yt-1773700794502/ch41.png",
+            "color": "#111827"
+          }
+        ],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-vo",
+        "type": "audio-vo",
+        "label": "Voiceover",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-music",
+        "type": "audio-music",
+        "label": "Music",
+        "clips": [],
+        "muted": false,
+        "volume": 0.15
+      },
+      {
+        "id": "track-text",
+        "type": "text",
+        "label": "Captions",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      }
+    ],
+    "voiceoverScripts": [
+      {
+        "sceneIndex": 0,
+        "text": "ChatGPT Plus costs $20/month. Set up Custom Instructions by describing your business, audience, and tone. This makes every response relevant, saving initial prompt time.",
+        "audioUrl": "/generated/ads/yt-1773700794502/vo-ch0.wav",
+        "durationSeconds": 11.411,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Chat",
+            "startTime": 0,
+            "endTime": 0.22
+          },
+          {
+            "id": "w-1",
+            "text": "GPT",
+            "startTime": 0.22,
+            "endTime": 0.76
+          },
+          {
+            "id": "w-2",
+            "text": "Plus",
+            "startTime": 0.76,
+            "endTime": 1.06
+          },
+          {
+            "id": "w-3",
+            "text": "costs",
+            "startTime": 1.06,
+            "endTime": 1.38
+          },
+          {
+            "id": "w-4",
+            "text": "$20",
+            "startTime": 1.38,
+            "endTime": 1.94
+          },
+          {
+            "id": "w-5",
+            "text": "per",
+            "startTime": 1.94,
+            "endTime": 2.38
+          },
+          {
+            "id": "w-6",
+            "text": "month.",
+            "startTime": 2.38,
+            "endTime": 2.68
+          },
+          {
+            "id": "w-7",
+            "text": "Set",
+            "startTime": 3.18,
+            "endTime": 3.4
+          },
+          {
+            "id": "w-8",
+            "text": "up",
+            "startTime": 3.4,
+            "endTime": 3.56
+          },
+          {
+            "id": "w-9",
+            "text": "custom",
+            "startTime": 3.56,
+            "endTime": 3.92
+          },
+          {
+            "id": "w-10",
+            "text": "instructions",
+            "startTime": 3.92,
+            "endTime": 4.56
+          },
+          {
+            "id": "w-11",
+            "text": "by",
+            "startTime": 4.56,
+            "endTime": 4.86
+          },
+          {
+            "id": "w-12",
+            "text": "describing",
+            "startTime": 4.86,
+            "endTime": 5.38
+          },
+          {
+            "id": "w-13",
+            "text": "your",
+            "startTime": 5.38,
+            "endTime": 5.56
+          },
+          {
+            "id": "w-14",
+            "text": "business,",
+            "startTime": 5.56,
+            "endTime": 5.86
+          },
+          {
+            "id": "w-15",
+            "text": "audience",
+            "startTime": 6.34,
+            "endTime": 6.66
+          },
+          {
+            "id": "w-16",
+            "text": "and",
+            "startTime": 6.66,
+            "endTime": 7
+          },
+          {
+            "id": "w-17",
+            "text": "tone.",
+            "startTime": 7,
+            "endTime": 7.28
+          },
+          {
+            "id": "w-18",
+            "text": "This",
+            "startTime": 7.86,
+            "endTime": 8.08
+          },
+          {
+            "id": "w-19",
+            "text": "makes",
+            "startTime": 8.08,
+            "endTime": 8.3
+          },
+          {
+            "id": "w-20",
+            "text": "every",
+            "startTime": 8.3,
+            "endTime": 8.78
+          },
+          {
+            "id": "w-21",
+            "text": "response",
+            "startTime": 8.78,
+            "endTime": 9.2
+          },
+          {
+            "id": "w-22",
+            "text": "relevant,",
+            "startTime": 9.2,
+            "endTime": 9.7
+          },
+          {
+            "id": "w-23",
+            "text": "saving",
+            "startTime": 10.12,
+            "endTime": 10.3
+          },
+          {
+            "id": "w-24",
+            "text": "initial",
+            "startTime": 10.3,
+            "endTime": 10.7
+          },
+          {
+            "id": "w-25",
+            "text": "prompt",
+            "startTime": 10.7,
+            "endTime": 10.96
+          },
+          {
+            "id": "w-26",
+            "text": "time.",
+            "startTime": 10.96,
+            "endTime": 11.24
+          }
+        ]
+      },
+      {
+        "sceneIndex": 1,
+        "text": "Use ChatGPT to create reusable content templates for common needs. Think social media posts, product descriptions, or blog outlines. This drastically reduces repetitive writing, freeing up time.",
+        "audioUrl": "/generated/ads/yt-1773700794502/vo-ch1.wav",
+        "durationSeconds": 13.251,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Use",
+            "startTime": 0,
+            "endTime": 0.58
+          },
+          {
+            "id": "w-1",
+            "text": "chat",
+            "startTime": 0.58,
+            "endTime": 0.88
+          },
+          {
+            "id": "w-2",
+            "text": "GPT",
+            "startTime": 0.88,
+            "endTime": 1.52
+          },
+          {
+            "id": "w-3",
+            "text": "to",
+            "startTime": 1.52,
+            "endTime": 1.86
+          },
+          {
+            "id": "w-4",
+            "text": "create",
+            "startTime": 1.86,
+            "endTime": 2.18
+          },
+          {
+            "id": "w-5",
+            "text": "reusable",
+            "startTime": 2.18,
+            "endTime": 2.82
+          },
+          {
+            "id": "w-6",
+            "text": "content",
+            "startTime": 2.82,
+            "endTime": 3.4
+          },
+          {
+            "id": "w-7",
+            "text": "templates",
+            "startTime": 3.4,
+            "endTime": 3.84
+          },
+          {
+            "id": "w-8",
+            "text": "for",
+            "startTime": 3.84,
+            "endTime": 4.1
+          },
+          {
+            "id": "w-9",
+            "text": "common",
+            "startTime": 4.1,
+            "endTime": 4.38
+          },
+          {
+            "id": "w-10",
+            "text": "needs.",
+            "startTime": 4.38,
+            "endTime": 4.82
+          },
+          {
+            "id": "w-11",
+            "text": "Think",
+            "startTime": 5.2,
+            "endTime": 5.42
+          },
+          {
+            "id": "w-12",
+            "text": "social",
+            "startTime": 5.42,
+            "endTime": 5.8
+          },
+          {
+            "id": "w-13",
+            "text": "media",
+            "startTime": 5.8,
+            "endTime": 6.22
+          },
+          {
+            "id": "w-14",
+            "text": "posts,",
+            "startTime": 6.22,
+            "endTime": 6.62
+          },
+          {
+            "id": "w-15",
+            "text": "product",
+            "startTime": 7,
+            "endTime": 7.22
+          },
+          {
+            "id": "w-16",
+            "text": "descriptions,",
+            "startTime": 7.22,
+            "endTime": 7.76
+          },
+          {
+            "id": "w-17",
+            "text": "or",
+            "startTime": 8.04,
+            "endTime": 8.34
+          },
+          {
+            "id": "w-18",
+            "text": "blog",
+            "startTime": 8.34,
+            "endTime": 8.58
+          },
+          {
+            "id": "w-19",
+            "text": "outlines.",
+            "startTime": 8.58,
+            "endTime": 9
+          },
+          {
+            "id": "w-20",
+            "text": "This",
+            "startTime": 9.56,
+            "endTime": 9.8
+          },
+          {
+            "id": "w-21",
+            "text": "drastically",
+            "startTime": 9.8,
+            "endTime": 10.4
+          },
+          {
+            "id": "w-22",
+            "text": "reduces",
+            "startTime": 10.4,
+            "endTime": 10.96
+          },
+          {
+            "id": "w-23",
+            "text": "repetitive",
+            "startTime": 10.96,
+            "endTime": 11.5
+          },
+          {
+            "id": "w-24",
+            "text": "writing,",
+            "startTime": 11.5,
+            "endTime": 11.96
+          },
+          {
+            "id": "w-25",
+            "text": "freeing",
+            "startTime": 12.4,
+            "endTime": 12.58
+          },
+          {
+            "id": "w-26",
+            "text": "up",
+            "startTime": 12.58,
+            "endTime": 12.68
+          },
+          {
+            "id": "w-27",
+            "text": "time.",
+            "startTime": 12.68,
+            "endTime": 12.94
+          }
+        ]
+      },
+      {
+        "sceneIndex": 2,
+        "text": "ChatGPT excels at drafting professional emails quickly. Whether it\u2019s customer inquiries or marketing outreach, use it to generate clear, concise messages. HubSpot 2025 reports SMBs save 5-15 hours/week on marketing tasks with AI.",
+        "audioUrl": "/generated/ads/yt-1773700794502/vo-ch2.wav",
+        "durationSeconds": 16.691,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Chat",
+            "startTime": 0,
+            "endTime": 0.36
+          },
+          {
+            "id": "w-1",
+            "text": "GPT",
+            "startTime": 0.36,
+            "endTime": 0.98
+          },
+          {
+            "id": "w-2",
+            "text": "excels",
+            "startTime": 0.98,
+            "endTime": 1.72
+          },
+          {
+            "id": "w-3",
+            "text": "at",
+            "startTime": 1.72,
+            "endTime": 1.92
+          },
+          {
+            "id": "w-4",
+            "text": "drafting",
+            "startTime": 1.92,
+            "endTime": 2.22
+          },
+          {
+            "id": "w-5",
+            "text": "professional",
+            "startTime": 2.22,
+            "endTime": 2.62
+          },
+          {
+            "id": "w-6",
+            "text": "emails",
+            "startTime": 2.62,
+            "endTime": 3.16
+          },
+          {
+            "id": "w-7",
+            "text": "quickly,",
+            "startTime": 3.16,
+            "endTime": 3.64
+          },
+          {
+            "id": "w-8",
+            "text": "whether",
+            "startTime": 4.08,
+            "endTime": 4.36
+          },
+          {
+            "id": "w-9",
+            "text": "it's",
+            "startTime": 4.36,
+            "endTime": 4.62
+          },
+          {
+            "id": "w-10",
+            "text": "customer",
+            "startTime": 4.62,
+            "endTime": 4.96
+          },
+          {
+            "id": "w-11",
+            "text": "inquiries",
+            "startTime": 4.96,
+            "endTime": 5.54
+          },
+          {
+            "id": "w-12",
+            "text": "or",
+            "startTime": 5.54,
+            "endTime": 5.88
+          },
+          {
+            "id": "w-13",
+            "text": "marketing",
+            "startTime": 5.88,
+            "endTime": 6.28
+          },
+          {
+            "id": "w-14",
+            "text": "outreach,",
+            "startTime": 6.28,
+            "endTime": 6.72
+          },
+          {
+            "id": "w-15",
+            "text": "use",
+            "startTime": 7.24,
+            "endTime": 7.38
+          },
+          {
+            "id": "w-16",
+            "text": "it",
+            "startTime": 7.38,
+            "endTime": 7.56
+          },
+          {
+            "id": "w-17",
+            "text": "to",
+            "startTime": 7.56,
+            "endTime": 7.66
+          },
+          {
+            "id": "w-18",
+            "text": "generate",
+            "startTime": 7.66,
+            "endTime": 8
+          },
+          {
+            "id": "w-19",
+            "text": "clear,",
+            "startTime": 8,
+            "endTime": 8.42
+          },
+          {
+            "id": "w-20",
+            "text": "concise",
+            "startTime": 8.7,
+            "endTime": 8.92
+          },
+          {
+            "id": "w-21",
+            "text": "messages.",
+            "startTime": 8.92,
+            "endTime": 9.5
+          },
+          {
+            "id": "w-22",
+            "text": "HubSpot",
+            "startTime": 10.16,
+            "endTime": 10.58
+          },
+          {
+            "id": "w-23",
+            "text": "2025",
+            "startTime": 10.58,
+            "endTime": 11.12
+          },
+          {
+            "id": "w-24",
+            "text": "reports",
+            "startTime": 11.12,
+            "endTime": 11.86
+          },
+          {
+            "id": "w-25",
+            "text": "SMBs",
+            "startTime": 11.86,
+            "endTime": 12.78
+          },
+          {
+            "id": "w-26",
+            "text": "save",
+            "startTime": 12.78,
+            "endTime": 12.94
+          },
+          {
+            "id": "w-27",
+            "text": "5",
+            "startTime": 12.94,
+            "endTime": 13.38
+          },
+          {
+            "id": "w-28",
+            "text": "to",
+            "startTime": 13.38,
+            "endTime": 13.62
+          },
+          {
+            "id": "w-29",
+            "text": "15",
+            "startTime": 13.62,
+            "endTime": 13.98
+          },
+          {
+            "id": "w-30",
+            "text": "hours",
+            "startTime": 13.98,
+            "endTime": 14.3
+          },
+          {
+            "id": "w-31",
+            "text": "per",
+            "startTime": 14.3,
+            "endTime": 14.56
+          },
+          {
+            "id": "w-32",
+            "text": "week",
+            "startTime": 14.56,
+            "endTime": 14.8
+          },
+          {
+            "id": "w-33",
+            "text": "on",
+            "startTime": 14.8,
+            "endTime": 15.04
+          },
+          {
+            "id": "w-34",
+            "text": "marketing",
+            "startTime": 15.04,
+            "endTime": 15.36
+          },
+          {
+            "id": "w-35",
+            "text": "tasks",
+            "startTime": 15.36,
+            "endTime": 15.72
+          },
+          {
+            "id": "w-36",
+            "text": "with",
+            "startTime": 15.72,
+            "endTime": 16.04
+          },
+          {
+            "id": "w-37",
+            "text": "AI.",
+            "startTime": 16.04,
+            "endTime": 16.3
+          }
+        ]
+      },
+      {
+        "sceneIndex": 3,
+        "text": "Connect ChatGPT to your workflow with Zapier's free plan. One hundred tasks per month, zero code. Set up a Zap: new form submission triggers ChatGPT to draft a reply, then sends it to your email.",
+        "audioUrl": "/generated/ads/yt-1773700794502/vo-ch3.wav",
+        "durationSeconds": 12.490958333333333,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Combine",
+            "startTime": 0,
+            "endTime": 0.76
+          },
+          {
+            "id": "w-1",
+            "text": "chat",
+            "startTime": 0.76,
+            "endTime": 1.02
+          },
+          {
+            "id": "w-2",
+            "text": "GPT",
+            "startTime": 1.02,
+            "endTime": 1.62
+          },
+          {
+            "id": "w-3",
+            "text": "with",
+            "startTime": 1.62,
+            "endTime": 2
+          },
+          {
+            "id": "w-4",
+            "text": "other",
+            "startTime": 2,
+            "endTime": 2.36
+          },
+          {
+            "id": "w-5",
+            "text": "AI",
+            "startTime": 2.36,
+            "endTime": 2.6
+          },
+          {
+            "id": "w-6",
+            "text": "tools.",
+            "startTime": 2.6,
+            "endTime": 3.16
+          },
+          {
+            "id": "w-7",
+            "text": "Canva",
+            "startTime": 3.58,
+            "endTime": 4.08
+          },
+          {
+            "id": "w-8",
+            "text": "Pro",
+            "startTime": 4.08,
+            "endTime": 4.36
+          },
+          {
+            "id": "w-9",
+            "text": "is",
+            "startTime": 4.36,
+            "endTime": 4.72
+          },
+          {
+            "id": "w-10",
+            "text": "$15",
+            "startTime": 4.72,
+            "endTime": 5.18
+          },
+          {
+            "id": "w-11",
+            "text": "per",
+            "startTime": 5.18,
+            "endTime": 5.72
+          },
+          {
+            "id": "w-12",
+            "text": "month",
+            "startTime": 5.72,
+            "endTime": 5.92
+          },
+          {
+            "id": "w-13",
+            "text": "for",
+            "startTime": 5.92,
+            "endTime": 6.26
+          },
+          {
+            "id": "w-14",
+            "text": "visual",
+            "startTime": 6.26,
+            "endTime": 6.7
+          },
+          {
+            "id": "w-15",
+            "text": "assets.",
+            "startTime": 6.7,
+            "endTime": 7.12
+          },
+          {
+            "id": "w-16",
+            "text": "Tidio",
+            "startTime": 7.92,
+            "endTime": 8.28
+          },
+          {
+            "id": "w-17",
+            "text": "Starter",
+            "startTime": 8.28,
+            "endTime": 8.72
+          },
+          {
+            "id": "w-18",
+            "text": "is",
+            "startTime": 8.72,
+            "endTime": 8.96
+          },
+          {
+            "id": "w-19",
+            "text": "$29",
+            "startTime": 8.96,
+            "endTime": 9.44
+          },
+          {
+            "id": "w-20",
+            "text": "per",
+            "startTime": 9.44,
+            "endTime": 9.96
+          },
+          {
+            "id": "w-21",
+            "text": "month,",
+            "startTime": 9.96,
+            "endTime": 10.28
+          },
+          {
+            "id": "w-22",
+            "text": "plus",
+            "startTime": 10.56,
+            "endTime": 10.76
+          },
+          {
+            "id": "w-23",
+            "text": "$39",
+            "startTime": 10.76,
+            "endTime": 11.34
+          },
+          {
+            "id": "w-24",
+            "text": "per",
+            "startTime": 11.34,
+            "endTime": 11.86
+          },
+          {
+            "id": "w-25",
+            "text": "month",
+            "startTime": 11.86,
+            "endTime": 12.14
+          },
+          {
+            "id": "w-26",
+            "text": "for",
+            "startTime": 12.14,
+            "endTime": 12.34
+          },
+          {
+            "id": "w-27",
+            "text": "Lyro",
+            "startTime": 12.34,
+            "endTime": 12.78
+          },
+          {
+            "id": "w-28",
+            "text": "AI",
+            "startTime": 12.78,
+            "endTime": 13.06
+          },
+          {
+            "id": "w-29",
+            "text": "chat",
+            "startTime": 13.06,
+            "endTime": 13.44
+          },
+          {
+            "id": "w-30",
+            "text": "bots,",
+            "startTime": 13.44,
+            "endTime": 13.64
+          },
+          {
+            "id": "w-31",
+            "text": "automating",
+            "startTime": 14.06,
+            "endTime": 14.44
+          },
+          {
+            "id": "w-32",
+            "text": "customer",
+            "startTime": 14.44,
+            "endTime": 14.9
+          },
+          {
+            "id": "w-33",
+            "text": "support.",
+            "startTime": 14.9,
+            "endTime": 15.3
+          }
+        ]
+      },
+      {
+        "sceneIndex": 4,
+        "text": "Here are three prompts you can steal right now. One: rewrite this email for a friendly professional tone. Two: give me five social post ideas about this topic. Three: summarize this customer feedback into three action items.",
+        "audioUrl": "/generated/ads/yt-1773700794502/vo-ch4.wav",
+        "durationSeconds": 15.130958333333334,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Always",
+            "startTime": 0,
+            "endTime": 0.48
+          },
+          {
+            "id": "w-1",
+            "text": "review",
+            "startTime": 0.48,
+            "endTime": 0.9
+          },
+          {
+            "id": "w-2",
+            "text": "AI",
+            "startTime": 0.9,
+            "endTime": 1.26
+          },
+          {
+            "id": "w-3",
+            "text": "-generated",
+            "startTime": 1.26,
+            "endTime": 1.76
+          },
+          {
+            "id": "w-4",
+            "text": "content",
+            "startTime": 1.76,
+            "endTime": 2.22
+          },
+          {
+            "id": "w-5",
+            "text": "for",
+            "startTime": 2.22,
+            "endTime": 2.5
+          },
+          {
+            "id": "w-6",
+            "text": "accuracy",
+            "startTime": 2.5,
+            "endTime": 3.02
+          },
+          {
+            "id": "w-7",
+            "text": "and",
+            "startTime": 3.02,
+            "endTime": 3.36
+          },
+          {
+            "id": "w-8",
+            "text": "brand",
+            "startTime": 3.36,
+            "endTime": 3.56
+          },
+          {
+            "id": "w-9",
+            "text": "voice.",
+            "startTime": 3.56,
+            "endTime": 3.98
+          },
+          {
+            "id": "w-10",
+            "text": "Chat",
+            "startTime": 4.46,
+            "endTime": 4.68
+          },
+          {
+            "id": "w-11",
+            "text": "GPT",
+            "startTime": 4.68,
+            "endTime": 5.24
+          },
+          {
+            "id": "w-12",
+            "text": "is",
+            "startTime": 5.24,
+            "endTime": 5.44
+          },
+          {
+            "id": "w-13",
+            "text": "a",
+            "startTime": 5.44,
+            "endTime": 5.56
+          },
+          {
+            "id": "w-14",
+            "text": "tool",
+            "startTime": 5.56,
+            "endTime": 5.82
+          },
+          {
+            "id": "w-15",
+            "text": "to",
+            "startTime": 5.82,
+            "endTime": 6.04
+          },
+          {
+            "id": "w-16",
+            "text": "assist,",
+            "startTime": 6.04,
+            "endTime": 6.34
+          },
+          {
+            "id": "w-17",
+            "text": "not",
+            "startTime": 6.68,
+            "endTime": 6.88
+          },
+          {
+            "id": "w-18",
+            "text": "replace",
+            "startTime": 6.88,
+            "endTime": 7.2
+          },
+          {
+            "id": "w-19",
+            "text": "your",
+            "startTime": 7.2,
+            "endTime": 7.42
+          },
+          {
+            "id": "w-20",
+            "text": "expertise,",
+            "startTime": 7.42,
+            "endTime": 7.92
+          },
+          {
+            "id": "w-21",
+            "text": "maintain",
+            "startTime": 8.44,
+            "endTime": 8.72
+          },
+          {
+            "id": "w-22",
+            "text": "human",
+            "startTime": 8.72,
+            "endTime": 9.12
+          },
+          {
+            "id": "w-23",
+            "text": "oversight",
+            "startTime": 9.12,
+            "endTime": 9.6
+          },
+          {
+            "id": "w-24",
+            "text": "to",
+            "startTime": 9.6,
+            "endTime": 9.88
+          },
+          {
+            "id": "w-25",
+            "text": "ensure",
+            "startTime": 9.88,
+            "endTime": 10.12
+          },
+          {
+            "id": "w-26",
+            "text": "quality",
+            "startTime": 10.12,
+            "endTime": 10.56
+          },
+          {
+            "id": "w-27",
+            "text": "and",
+            "startTime": 10.56,
+            "endTime": 10.9
+          },
+          {
+            "id": "w-28",
+            "text": "authenticity.",
+            "startTime": 10.9,
+            "endTime": 11.38
+          }
+        ]
+      }
+    ],
+    "backgroundMusicVolume": 0.15,
+    "intro": {
+      "channelName": "AI for Small Business",
+      "videoTitle": "ChatGPT for Small Business: Custom Setup & Content in 15 Min",
+      "subtitle": "AI for Small Business: Episode 1",
+      "hookText": "68% of small businesses use AI. ChatGPT Plus costs $20/month, saving hours.",
+      "durationSeconds": 10,
+      "hookAudioUrl": "/generated/ads/yt-1773700794502/vo-ch98.wav",
+      "hookAudioDuration": 8.091
+    },
+    "outro": {
+      "channelName": "AI for Small Business",
+      "ctaText": "You've learned to customize ChatGPT for efficiency; next, we'll explore advanced AI tools for marketing automation.",
+      "ctaAudioUrl": "/generated/ads/yt-1773700794502/vo-ch99.wav",
+      "ctaDurationSeconds": 7.291,
+      "durationSeconds": 9
+    },
+    "chapters": [
+      {
+        "title": "Custom Instructions: Your AI's Foundation",
+        "startTime": 10
+      },
+      {
+        "title": "Content Templates: Boost Daily Productivity",
+        "startTime": 22.911
+      },
+      {
+        "title": "Email Drafting: Faster Customer Service",
+        "startTime": 37.662
+      },
+      {
+        "title": "AI Tool Integration for SMBs",
+        "startTime": 55.852999999999994
+      },
+      {
+        "title": "Best Practices: Review and Refine",
+        "startTime": 69.84395833333333
+      }
+    ],
+    "lowerThird": {
+      "channelName": "AI for Small Business",
+      "topic": "ChatGPT for Small Business: Custom Setup & Content in 15 Min"
+    },
+    "motionGraphics": [
+      {
+        "variant": "process-steps",
+        "title": "Set Up ChatGPT for Your Business",
+        "items": [
+          "Open ChatGPT > Custom Instructions",
+          "Describe your business in 2 sentences",
+          "Save and test with a real customer question"
+        ],
+        "position": "right",
+        "offsetSeconds": 3,
+        "duration": 4,
+        "startTime": 14.5
+      },
+      {
+        "variant": "key-point",
+        "title": "Consistent Brand Voice",
+        "icon": "\ud83d\udde3\ufe0f",
+        "position": "right",
+        "offsetSeconds": 2,
+        "duration": 3,
+        "startTime": 26.411
+      },
+      {
+        "variant": "comparison",
+        "title": "Before/After Content Creation",
+        "beforeText": "Manual Drafts: 30 min per post",
+        "afterText": "Template + AI: 5 min per post",
+        "position": "right",
+        "offsetSeconds": 6,
+        "duration": 4,
+        "startTime": 31.411
+      },
+      {
+        "variant": "stat",
+        "statValue": "5-15 hours/week",
+        "statLabel": "SMBs save on marketing with AI (HubSpot 2025)",
+        "position": "right",
+        "offsetSeconds": 3,
+        "duration": 4,
+        "startTime": 42.162
+      },
+      {
+        "variant": "process-steps",
+        "title": "Your First Zap",
+        "items": [
+          "Zapier.com > Create Zap",
+          "Trigger: Google Forms > New Response",
+          "Action: ChatGPT > Generate Reply",
+          "Action: Gmail > Send Draft"
+        ],
+        "position": "right",
+        "startTime": 61.852999999999994,
+        "duration": 4
+      },
+      {
+        "variant": "glass-card",
+        "title": "Copy-Paste Prompts",
+        "items": [
+          "Rewrite this email in a friendly professional tone",
+          "Give me 5 social post ideas about [topic]",
+          "Summarize this feedback into 3 action items"
+        ],
+        "position": "right",
+        "startTime": 73.84395833333333,
+        "duration": 4
+      }
+    ],
+    "transitionType": "zoomBlur",
+    "transitionDurationFrames": 20,
+    "ambientEffects": {
+      "filmGrain": {
+        "enabled": true,
+        "variant": "fine",
+        "intensity": 0.2
+      },
+      "particles": {
+        "enabled": true,
+        "variant": "float",
+        "color": "white",
+        "count": 40,
+        "opacity": 0.3
+      }
+    }
+  }
+}

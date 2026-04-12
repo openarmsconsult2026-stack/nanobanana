@@ -1,0 +1,99 @@
+{
+  "seriesId": "ai-tools",
+  "seriesName": "AI Tools for Business",
+  "playlistName": "AI Tools for Business \u2014 Shorts",
+  "playlistId": "",
+  "accentColor": "#00b4d8",
+  "icon": "AI",
+  "channelName": "AI for Small Business",
+  "categoryId": "28",
+  "defaultTags": [
+    "AI tools",
+    "small business AI",
+    "business automation",
+    "AI for entrepreneurs",
+    "productivity hacks"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "topic": "This AI Tool Writes Your Google Review Responses in 10 Seconds",
+      "status": "posted",
+      "postedAt": "2026-04-01T21:28:03.051115",
+      "projectId": "short-1775093196662",
+      "url": "https://www.youtube.com/watch?v=yRk-klU5X_0"
+    },
+    {
+      "episode": 2,
+      "topic": "Stop Paying $500/mo for Social Media \u2014 Use This Free Tool",
+      "status": "posted",
+      "postedAt": "2026-04-04T10:02:05.682899",
+      "projectId": "short-1775311206372",
+      "url": "https://www.youtube.com/watch?v=x85wPush324"
+    },
+    {
+      "episode": 3,
+      "topic": "3 Automations Every Dentist Needs (Saves 5 Hours/Week)",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 4,
+      "topic": "Your Competitor Is Using AI and You're Not \u2014 Here's Proof",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 5,
+      "topic": "The $0 AI Tool That Replaced My Receptionist",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 6,
+      "topic": "How This Restaurant Cut Marketing Costs 60% with AI",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 7,
+      "topic": "AI Just Made Your Business Card Obsolete \u2014 Here's What to Use Instead",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 8,
+      "topic": "The 30-Second AI Hack Every Real Estate Agent Needs",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 9,
+      "topic": "Why 73% of Small Businesses Will Use AI by 2027",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    },
+    {
+      "episode": 10,
+      "topic": "This Free AI Writes Better Emails Than Your Marketing Agency",
+      "status": "pending",
+      "postedAt": null,
+      "projectId": null,
+      "url": null
+    }
+  ]
+}

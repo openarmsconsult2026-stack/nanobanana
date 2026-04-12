@@ -1,0 +1,84 @@
+{
+  "seriesId": "psychology-success",
+  "seriesName": "Psychology of Success",
+  "playlistName": "Psychology of Success \u2014 Mind Tricks That Actually Work",
+  "playlistId": "PL76bTGXnirXRhhA0gjN7DzuEl1R15ZKLi",
+  "accentColor": "#9C27B0",
+  "icon": "\ud83e\udde0",
+  "channelName": "AI for Small Business",
+  "categoryId": "27",
+  "defaultTags": [
+    "psychology",
+    "success mindset",
+    "cognitive bias",
+    "behavioral science",
+    "self improvement"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "topic": "7 Persuasion Techniques Used by Apple, Nike, and Amazon \u2014 Backed by Cialdini's Research",
+      "status": "posted",
+      "postedAt": "2026-03-22T17:27:41.106579",
+      "projectId": "yt-1774214584134",
+      "url": "https://www.youtube.com/watch?v=TqMh3XVKiT0"
+    },
+    {
+      "episode": 2,
+      "topic": "How Todoist, Notion, and Habitica Use Psychology to Stop You From Quitting Your Goals",
+      "status": "posted",
+      "postedAt": "2026-03-22T17:44:04.952818",
+      "projectId": "yt-1774215582690",
+      "url": "https://www.youtube.com/watch?v=6ZhFcAu8Q_U"
+    },
+    {
+      "episode": 3,
+      "topic": "The Dunning-Kruger Effect \u2014 How Coursera, Udemy, and LinkedIn Learning Fight Overconfidence",
+      "status": "posted",
+      "postedAt": "2026-03-25T10:08:24.887890",
+      "projectId": "yt-1774447201278",
+      "url": "https://www.youtube.com/watch?v=YQVFxzFnxmg"
+    },
+    {
+      "episode": 4,
+      "topic": "5 Cognitive Biases That Cost You Money \u2014 How Mint, YNAB, and Copilot Help You Avoid Them",
+      "status": "posted",
+      "postedAt": "2026-04-01T21:25:50.746623",
+      "projectId": "yt-1775092824845",
+      "url": "https://www.youtube.com/watch?v=cP4ez9UZu6I"
+    },
+    {
+      "episode": 5,
+      "topic": "Why TikTok, YouTube Shorts, and Instagram Reels Are Psychologically Addictive (The Hook Model)",
+      "status": "posted",
+      "postedAt": "2026-04-08T14:14:21.943748",
+      "projectId": "yt-1775671692624",
+      "url": "https://www.youtube.com/watch?v=Ka-wDajKedk"
+    },
+    {
+      "episode": 6,
+      "topic": "Decision Fatigue Fix \u2014 How Steve Jobs, Obama, and Zuckerberg Used Capsule Wardrobes (+ Cladwell App)",
+      "status": "pending"
+    },
+    {
+      "episode": 7,
+      "topic": "Body Language Secrets \u2014 What FBI Negotiator Chris Voss Teaches in MasterClass ($10/mo)",
+      "status": "pending"
+    },
+    {
+      "episode": 8,
+      "topic": "The Zeigarnik Effect \u2014 How Asana, Monday.com, and ClickUp Use Unfinished Tasks to Keep You Productive",
+      "status": "pending"
+    },
+    {
+      "episode": 9,
+      "topic": "10 Dark Psychology Tricks Amazon, Booking.com, and Uber Use to Make You Spend More",
+      "status": "pending"
+    },
+    {
+      "episode": 10,
+      "topic": "Build Any Habit in 66 Days \u2014 Using Streaks, Habitify, and James Clear's Atomic Habits Framework",
+      "status": "pending"
+    }
+  ]
+}

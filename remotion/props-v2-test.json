@@ -1,0 +1,639 @@
+{
+  "timeline": {
+    "version": 1,
+    "totalDuration": 51.772999999999996,
+    "framesPerSecond": 30,
+    "tracks": [
+      {
+        "id": "track-video",
+        "type": "video",
+        "label": "Video",
+        "clips": [
+          {
+            "id": "clip-0-0",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 9.5,
+            "endTime": 15.0455,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Content Creation (1/2)",
+            "imageUrl": "/generated/ads/yt-1773699859186/ch0.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-0-1",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 15.0455,
+            "endTime": 20.591,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Content Creation (2/2)",
+            "imageUrl": "/generated/ads/yt-1773699859186/ch1.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-0",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 22.091,
+            "endTime": 27.6765,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Customer Care (1/2)",
+            "imageUrl": "/generated/ads/yt-1773699859186/ch10.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-1",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 27.6765,
+            "endTime": 33.262,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Customer Care (2/2)",
+            "imageUrl": "/generated/ads/yt-1773699859186/ch11.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-0",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 34.762,
+            "endTime": 40.2675,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Operations & Planning (1/2)",
+            "imageUrl": "/generated/ads/yt-1773699859186/ch20.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-1",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 40.2675,
+            "endTime": 45.772999999999996,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Operations & Planning (2/2)",
+            "imageUrl": "/generated/ads/yt-1773699859186/ch21.png",
+            "color": "#111827"
+          }
+        ],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-vo",
+        "type": "audio-vo",
+        "label": "Voiceover",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-music",
+        "type": "audio-music",
+        "label": "Music",
+        "clips": [],
+        "muted": false,
+        "volume": 0.15
+      },
+      {
+        "id": "track-text",
+        "type": "text",
+        "label": "Captions",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      }
+    ],
+    "voiceoverScripts": [
+      {
+        "sceneIndex": 0,
+        "text": "Content creation drains small businesses. AI writing assistants draft emails, social posts, and outlines in minutes. Now, how about handling customer interactions?",
+        "audioUrl": "/generated/ads/yt-1773699859186/vo-ch0.wav",
+        "durationSeconds": 11.091,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Content",
+            "startTime": 0,
+            "endTime": 0.54
+          },
+          {
+            "id": "w-1",
+            "text": "creation",
+            "startTime": 0.54,
+            "endTime": 1.06
+          },
+          {
+            "id": "w-2",
+            "text": "drains",
+            "startTime": 1.06,
+            "endTime": 1.58
+          },
+          {
+            "id": "w-3",
+            "text": "small",
+            "startTime": 1.58,
+            "endTime": 2.16
+          },
+          {
+            "id": "w-4",
+            "text": "businesses,",
+            "startTime": 2.16,
+            "endTime": 2.68
+          },
+          {
+            "id": "w-5",
+            "text": "AI",
+            "startTime": 3.3,
+            "endTime": 3.52
+          },
+          {
+            "id": "w-6",
+            "text": "writing",
+            "startTime": 3.52,
+            "endTime": 3.92
+          },
+          {
+            "id": "w-7",
+            "text": "assistance,",
+            "startTime": 3.92,
+            "endTime": 4.34
+          },
+          {
+            "id": "w-8",
+            "text": "draft",
+            "startTime": 4.72,
+            "endTime": 4.84
+          },
+          {
+            "id": "w-9",
+            "text": "emails,",
+            "startTime": 4.84,
+            "endTime": 5.34
+          },
+          {
+            "id": "w-10",
+            "text": "social",
+            "startTime": 5.8,
+            "endTime": 6.02
+          },
+          {
+            "id": "w-11",
+            "text": "posts,",
+            "startTime": 6.02,
+            "endTime": 6.42
+          },
+          {
+            "id": "w-12",
+            "text": "and",
+            "startTime": 6.58,
+            "endTime": 6.66
+          },
+          {
+            "id": "w-13",
+            "text": "outlines",
+            "startTime": 6.66,
+            "endTime": 7.04
+          },
+          {
+            "id": "w-14",
+            "text": "in",
+            "startTime": 7.04,
+            "endTime": 7.3
+          },
+          {
+            "id": "w-15",
+            "text": "minutes.",
+            "startTime": 7.3,
+            "endTime": 7.56
+          },
+          {
+            "id": "w-16",
+            "text": "Now,",
+            "startTime": 8.3,
+            "endTime": 8.54
+          },
+          {
+            "id": "w-17",
+            "text": "how",
+            "startTime": 8.78,
+            "endTime": 9.1
+          },
+          {
+            "id": "w-18",
+            "text": "about",
+            "startTime": 9.1,
+            "endTime": 9.28
+          },
+          {
+            "id": "w-19",
+            "text": "handling",
+            "startTime": 9.28,
+            "endTime": 9.6
+          },
+          {
+            "id": "w-20",
+            "text": "customer",
+            "startTime": 9.6,
+            "endTime": 10.02
+          },
+          {
+            "id": "w-21",
+            "text": "interactions?",
+            "startTime": 10.02,
+            "endTime": 10.56
+          }
+        ]
+      },
+      {
+        "sceneIndex": 1,
+        "text": "Customer service is a constant drain. AI chatbots handle common questions, qualify leads 24/7. This frees you up. What about operations and planning?",
+        "audioUrl": "/generated/ads/yt-1773699859186/vo-ch1.wav",
+        "durationSeconds": 11.171,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Customer",
+            "startTime": 0,
+            "endTime": 0.64
+          },
+          {
+            "id": "w-1",
+            "text": "service",
+            "startTime": 0.64,
+            "endTime": 1.1
+          },
+          {
+            "id": "w-2",
+            "text": "is",
+            "startTime": 1.1,
+            "endTime": 1.42
+          },
+          {
+            "id": "w-3",
+            "text": "a",
+            "startTime": 1.42,
+            "endTime": 1.54
+          },
+          {
+            "id": "w-4",
+            "text": "constant",
+            "startTime": 1.54,
+            "endTime": 2.06
+          },
+          {
+            "id": "w-5",
+            "text": "drain.",
+            "startTime": 2.06,
+            "endTime": 2.44
+          },
+          {
+            "id": "w-6",
+            "text": "AI",
+            "startTime": 3,
+            "endTime": 3.18
+          },
+          {
+            "id": "w-7",
+            "text": "chat",
+            "startTime": 3.18,
+            "endTime": 3.48
+          },
+          {
+            "id": "w-8",
+            "text": "bots",
+            "startTime": 3.48,
+            "endTime": 3.72
+          },
+          {
+            "id": "w-9",
+            "text": "handle",
+            "startTime": 3.72,
+            "endTime": 4.1
+          },
+          {
+            "id": "w-10",
+            "text": "common",
+            "startTime": 4.1,
+            "endTime": 4.42
+          },
+          {
+            "id": "w-11",
+            "text": "questions,",
+            "startTime": 4.42,
+            "endTime": 4.86
+          },
+          {
+            "id": "w-12",
+            "text": "Qualify",
+            "startTime": 5.24,
+            "endTime": 5.62
+          },
+          {
+            "id": "w-13",
+            "text": "Leads",
+            "startTime": 5.62,
+            "endTime": 6
+          },
+          {
+            "id": "w-14",
+            "text": "24",
+            "startTime": 6,
+            "endTime": 6.32
+          },
+          {
+            "id": "w-15",
+            "text": "-7.",
+            "startTime": 6.32,
+            "endTime": 6.78
+          },
+          {
+            "id": "w-16",
+            "text": "This",
+            "startTime": 7.22,
+            "endTime": 7.48
+          },
+          {
+            "id": "w-17",
+            "text": "frees",
+            "startTime": 7.48,
+            "endTime": 7.78
+          },
+          {
+            "id": "w-18",
+            "text": "you",
+            "startTime": 7.78,
+            "endTime": 7.96
+          },
+          {
+            "id": "w-19",
+            "text": "up.",
+            "startTime": 7.96,
+            "endTime": 8.2
+          },
+          {
+            "id": "w-20",
+            "text": "What",
+            "startTime": 8.78,
+            "endTime": 9.04
+          },
+          {
+            "id": "w-21",
+            "text": "about",
+            "startTime": 9.04,
+            "endTime": 9.36
+          },
+          {
+            "id": "w-22",
+            "text": "operations",
+            "startTime": 9.36,
+            "endTime": 9.98
+          },
+          {
+            "id": "w-23",
+            "text": "and",
+            "startTime": 9.98,
+            "endTime": 10.28
+          },
+          {
+            "id": "w-24",
+            "text": "planning?",
+            "startTime": 10.28,
+            "endTime": 10.64
+          }
+        ]
+      },
+      {
+        "sceneIndex": 2,
+        "text": "Complex data analysis and project planning used to take days. Now, AI summarizes reports, identifies trends, and helps schedule. Imagine the efficiency.",
+        "audioUrl": "/generated/ads/yt-1773699859186/vo-ch2.wav",
+        "durationSeconds": 11.011,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Complex",
+            "startTime": 0,
+            "endTime": 0.68
+          },
+          {
+            "id": "w-1",
+            "text": "data",
+            "startTime": 0.68,
+            "endTime": 1.06
+          },
+          {
+            "id": "w-2",
+            "text": "analysis",
+            "startTime": 1.06,
+            "endTime": 1.66
+          },
+          {
+            "id": "w-3",
+            "text": "and",
+            "startTime": 1.66,
+            "endTime": 1.94
+          },
+          {
+            "id": "w-4",
+            "text": "project",
+            "startTime": 1.94,
+            "endTime": 2.28
+          },
+          {
+            "id": "w-5",
+            "text": "planning",
+            "startTime": 2.28,
+            "endTime": 2.68
+          },
+          {
+            "id": "w-6",
+            "text": "used",
+            "startTime": 2.68,
+            "endTime": 3.1
+          },
+          {
+            "id": "w-7",
+            "text": "to",
+            "startTime": 3.1,
+            "endTime": 3.32
+          },
+          {
+            "id": "w-8",
+            "text": "take",
+            "startTime": 3.32,
+            "endTime": 3.48
+          },
+          {
+            "id": "w-9",
+            "text": "days.",
+            "startTime": 3.48,
+            "endTime": 3.82
+          },
+          {
+            "id": "w-10",
+            "text": "Now",
+            "startTime": 4.36,
+            "endTime": 4.66
+          },
+          {
+            "id": "w-11",
+            "text": "AI",
+            "startTime": 4.66,
+            "endTime": 5.18
+          },
+          {
+            "id": "w-12",
+            "text": "summarizes",
+            "startTime": 5.18,
+            "endTime": 6.04
+          },
+          {
+            "id": "w-13",
+            "text": "reports,",
+            "startTime": 6.04,
+            "endTime": 6.44
+          },
+          {
+            "id": "w-14",
+            "text": "identifies",
+            "startTime": 6.9,
+            "endTime": 7.24
+          },
+          {
+            "id": "w-15",
+            "text": "trends,",
+            "startTime": 7.24,
+            "endTime": 7.64
+          },
+          {
+            "id": "w-16",
+            "text": "and",
+            "startTime": 7.64,
+            "endTime": 8.12
+          },
+          {
+            "id": "w-17",
+            "text": "helps",
+            "startTime": 8.12,
+            "endTime": 8.38
+          },
+          {
+            "id": "w-18",
+            "text": "schedule.",
+            "startTime": 8.38,
+            "endTime": 8.76
+          },
+          {
+            "id": "w-19",
+            "text": "Imagine",
+            "startTime": 9.36,
+            "endTime": 9.86
+          },
+          {
+            "id": "w-20",
+            "text": "the",
+            "startTime": 9.86,
+            "endTime": 10.1
+          },
+          {
+            "id": "w-21",
+            "text": "efficiency.",
+            "startTime": 10.1,
+            "endTime": 10.58
+          }
+        ]
+      }
+    ],
+    "backgroundMusicVolume": 0.15,
+    "intro": {
+      "channelName": "AI for Small Business",
+      "videoTitle": "3 AI Tools: 80% Less Small Biz Busywork",
+      "subtitle": "Automate your daily grind",
+      "hookText": "Small businesses waste 12 hours weekly on tasks AI handles in minutes.",
+      "durationSeconds": 8,
+      "hookAudioUrl": "/generated/ads/yt-1773699859186/vo-ch98.wav",
+      "hookAudioDuration": 5.571
+    },
+    "outro": {
+      "channelName": "AI for Small Business",
+      "ctaText": "Go watch the automation one next \u2014 it's the piece that ties all this together.",
+      "ctaAudioUrl": "/generated/ads/yt-1773699859186/vo-ch99.wav",
+      "ctaDurationSeconds": 4.891,
+      "durationSeconds": 6
+    },
+    "chapters": [
+      {
+        "title": "AI for Content Creation",
+        "startTime": 8
+      },
+      {
+        "title": "AI for Customer Care",
+        "startTime": 20.591
+      },
+      {
+        "title": "AI for Operations & Planning",
+        "startTime": 33.262
+      }
+    ],
+    "lowerThird": {
+      "channelName": "AI for Small Business",
+      "topic": "3 AI Tools: 80% Less Small Biz Busywork"
+    },
+    "motionGraphics": [
+      {
+        "variant": "key-point",
+        "title": "Content Drafting",
+        "icon": "\u270d\ufe0f",
+        "position": "right",
+        "offsetSeconds": 3,
+        "duration": 3.5,
+        "startTime": 12.5
+      },
+      {
+        "variant": "checklist",
+        "title": "AI Chatbot Benefits",
+        "items": [
+          "Answer FAQs",
+          "Qualify Leads",
+          "24/7 Support"
+        ],
+        "position": "right",
+        "offsetSeconds": 4,
+        "duration": 4,
+        "startTime": 26.091
+      },
+      {
+        "variant": "stat",
+        "statValue": "40%",
+        "statLabel": "faster decision making with AI",
+        "title": "Decision Speed",
+        "position": "right",
+        "offsetSeconds": 3,
+        "duration": 3.5,
+        "startTime": 37.762
+      }
+    ],
+    "transitionType": "zoomBlur",
+    "transitionDurationFrames": 20,
+    "ambientEffects": {
+      "filmGrain": {
+        "enabled": true,
+        "variant": "fine",
+        "intensity": 0.2
+      },
+      "particles": {
+        "enabled": true,
+        "variant": "float",
+        "color": "white",
+        "count": 40,
+        "opacity": 0.3
+      }
+    }
+  }
+}

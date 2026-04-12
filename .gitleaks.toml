@@ -1,0 +1,10 @@
+title = "gitleaks config for nanobanana"
+
+[allowlist]
+description = "Known false positives"
+paths = [
+  '''\.gitleaks\.toml$''',
+  '''SECURITY\.md$''',
+  '''\.env\.example$''',
+  '''package-lock\.json$''',
+]

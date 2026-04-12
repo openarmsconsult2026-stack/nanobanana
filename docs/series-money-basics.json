@@ -1,0 +1,82 @@
+{
+  "seriesId": "money-basics",
+  "seriesName": "Money Basics",
+  "playlistName": "Money Basics \u2014 Personal Finance for Beginners",
+  "playlistId": "PL76bTGXnirXR3zYwdSUX3auSks75N3P4l",
+  "accentColor": "#00C853",
+  "icon": "$",
+  "channelName": "AI for Small Business",
+  "categoryId": "22",
+  "defaultTags": [
+    "personal finance",
+    "money tips",
+    "budgeting",
+    "saving money",
+    "financial literacy"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "topic": "5 Free Apps That Manage Your Money Better Than You Do (YNAB vs Mint vs Copilot vs PocketGuard vs Goodbudget)",
+      "status": "posted",
+      "videoId": "tw02Wx77W4Y"
+    },
+    {
+      "episode": 2,
+      "topic": "How to Save $500/Month Using Acorns, Qapital, and Digit \u2014 3 Apps Tested for 30 Days",
+      "status": "posted",
+      "postedAt": "2026-03-22T17:32:00.735387",
+      "projectId": "yt-1774214864639",
+      "url": "https://www.youtube.com/watch?v=xpMdS36Yubg"
+    },
+    {
+      "episode": 3,
+      "topic": "I Tested the 50/30/20 Rule with Monarch Money for 60 Days \u2014 Here's What Happened",
+      "status": "posted",
+      "postedAt": "2026-03-22T17:51:37.445243",
+      "projectId": "yt-1774216026763",
+      "url": "https://www.youtube.com/watch?v=BLLpalRaspI"
+    },
+    {
+      "episode": 4,
+      "topic": "Marcus vs Ally vs Wealthfront \u2014 Best High-Yield Savings for Your Emergency Fund in 2026",
+      "status": "posted",
+      "postedAt": "2026-03-25T00:54:20.496435",
+      "projectId": "yt-1774414184007",
+      "url": "https://www.youtube.com/watch?v=gG1yULmhOcM"
+    },
+    {
+      "episode": 5,
+      "topic": "How I Raised My Credit Score 120 Points Using Credit Karma, Experian, and Self (Step by Step)",
+      "status": "posted",
+      "postedAt": "2026-04-06T10:08:07.100093",
+      "projectId": "yt-1775484080615",
+      "url": "https://www.youtube.com/watch?v=6YvUCMRqBL4"
+    },
+    {
+      "episode": 6,
+      "topic": "How to Start Investing with $50 Using Fidelity, Schwab, or Vanguard Index Funds",
+      "status": "pending"
+    },
+    {
+      "episode": 7,
+      "topic": "I Used Rocket Money and Trim to Cancel Hidden Subscriptions \u2014 Saved $247/Month",
+      "status": "pending"
+    },
+    {
+      "episode": 8,
+      "topic": "Salary Negotiation Scripts That Work \u2014 Using Glassdoor, Levels.fyi, and Payscale Data",
+      "status": "pending"
+    },
+    {
+      "episode": 9,
+      "topic": "Side Hustle Taxes Made Simple \u2014 QuickBooks Self-Employed vs FreshBooks vs TurboTax Comparison",
+      "status": "pending"
+    },
+    {
+      "episode": 10,
+      "topic": "Your 90-Day Money Reset \u2014 The Exact Tools and Steps to Go From Broke to Stable",
+      "status": "pending"
+    }
+  ]
+}

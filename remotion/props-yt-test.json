@@ -1,0 +1,1202 @@
+{
+  "timeline": {
+    "version": 1,
+    "totalDuration": 98.553,
+    "framesPerSecond": 30,
+    "tracks": [
+      {
+        "id": "track-video",
+        "type": "video",
+        "label": "Video",
+        "clips": [
+          {
+            "id": "clip-0-0",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 21,
+            "endTime": 27.603666666666665,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Content & Communication (1/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch0.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-0-1",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 27.603666666666665,
+            "endTime": 34.20733333333333,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Content & Communication (2/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch1.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-0-2",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 34.20733333333333,
+            "endTime": 40.811,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Content & Communication (3/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch2.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-0",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 42.811,
+            "endTime": 50.534666666666666,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Data & Decisions (1/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch10.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-1",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 50.534666666666666,
+            "endTime": 58.25833333333333,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Data & Decisions (2/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch11.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-1-2",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 58.25833333333333,
+            "endTime": 65.982,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Data & Decisions (3/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch12.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-0",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 67.982,
+            "endTime": 73.839,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Operations & Automation (1/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch20.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-1",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 73.839,
+            "endTime": 79.696,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Operations & Automation (2/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch21.png",
+            "color": "#111827"
+          },
+          {
+            "id": "clip-2-2",
+            "sceneIndex": 2,
+            "trackId": "track-video",
+            "startTime": 79.696,
+            "endTime": 85.553,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "AI for Operations & Automation (3/3)",
+            "imageUrl": "/generated/ads/yt-1773698493801/ch22.png",
+            "color": "#111827"
+          }
+        ],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-vo",
+        "type": "audio-vo",
+        "label": "Voiceover",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-music",
+        "type": "audio-music",
+        "label": "Music",
+        "clips": [],
+        "muted": false,
+        "volume": 0.15
+      },
+      {
+        "id": "track-text",
+        "type": "text",
+        "label": "Captions",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      }
+    ],
+    "voiceoverScripts": [
+      {
+        "sceneIndex": 0,
+        "text": "First, reclaim your time from endless writing. AI tools can draft emails, generate social media posts, and even create blog content in minutes. This frees you to focus on strategy, not just execution. But none of this matters if you're still drowning in data, which brings us to our next game-changer.",
+        "audioUrl": "/generated/ads/yt-1773698493801/vo-ch0.wav",
+        "durationSeconds": 19.811,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "First,",
+            "startTime": 0,
+            "endTime": 0.62
+          },
+          {
+            "id": "w-1",
+            "text": "reclaim",
+            "startTime": 1.08,
+            "endTime": 1.44
+          },
+          {
+            "id": "w-2",
+            "text": "your",
+            "startTime": 1.44,
+            "endTime": 1.78
+          },
+          {
+            "id": "w-3",
+            "text": "time",
+            "startTime": 1.78,
+            "endTime": 2.08
+          },
+          {
+            "id": "w-4",
+            "text": "from",
+            "startTime": 2.08,
+            "endTime": 2.34
+          },
+          {
+            "id": "w-5",
+            "text": "endless",
+            "startTime": 2.34,
+            "endTime": 2.84
+          },
+          {
+            "id": "w-6",
+            "text": "writing.",
+            "startTime": 2.84,
+            "endTime": 3.32
+          },
+          {
+            "id": "w-7",
+            "text": "AI",
+            "startTime": 3.96,
+            "endTime": 4.14
+          },
+          {
+            "id": "w-8",
+            "text": "tools",
+            "startTime": 4.14,
+            "endTime": 4.56
+          },
+          {
+            "id": "w-9",
+            "text": "can",
+            "startTime": 4.56,
+            "endTime": 4.8
+          },
+          {
+            "id": "w-10",
+            "text": "draft",
+            "startTime": 4.8,
+            "endTime": 5.02
+          },
+          {
+            "id": "w-11",
+            "text": "emails,",
+            "startTime": 5.02,
+            "endTime": 5.58
+          },
+          {
+            "id": "w-12",
+            "text": "generate",
+            "startTime": 6.04,
+            "endTime": 6.28
+          },
+          {
+            "id": "w-13",
+            "text": "social",
+            "startTime": 6.28,
+            "endTime": 6.64
+          },
+          {
+            "id": "w-14",
+            "text": "media",
+            "startTime": 6.64,
+            "endTime": 7.04
+          },
+          {
+            "id": "w-15",
+            "text": "posts,",
+            "startTime": 7.04,
+            "endTime": 7.5
+          },
+          {
+            "id": "w-16",
+            "text": "and",
+            "startTime": 7.64,
+            "endTime": 8
+          },
+          {
+            "id": "w-17",
+            "text": "even",
+            "startTime": 8,
+            "endTime": 8.32
+          },
+          {
+            "id": "w-18",
+            "text": "create",
+            "startTime": 8.32,
+            "endTime": 8.72
+          },
+          {
+            "id": "w-19",
+            "text": "blog",
+            "startTime": 8.72,
+            "endTime": 9.02
+          },
+          {
+            "id": "w-20",
+            "text": "content",
+            "startTime": 9.02,
+            "endTime": 9.5
+          },
+          {
+            "id": "w-21",
+            "text": "in",
+            "startTime": 9.5,
+            "endTime": 9.72
+          },
+          {
+            "id": "w-22",
+            "text": "minutes.",
+            "startTime": 9.72,
+            "endTime": 10.04
+          },
+          {
+            "id": "w-23",
+            "text": "This",
+            "startTime": 10.64,
+            "endTime": 10.88
+          },
+          {
+            "id": "w-24",
+            "text": "frees",
+            "startTime": 10.88,
+            "endTime": 11.24
+          },
+          {
+            "id": "w-25",
+            "text": "you",
+            "startTime": 11.24,
+            "endTime": 11.4
+          },
+          {
+            "id": "w-26",
+            "text": "to",
+            "startTime": 11.4,
+            "endTime": 11.54
+          },
+          {
+            "id": "w-27",
+            "text": "focus",
+            "startTime": 11.54,
+            "endTime": 11.82
+          },
+          {
+            "id": "w-28",
+            "text": "on",
+            "startTime": 11.82,
+            "endTime": 12.02
+          },
+          {
+            "id": "w-29",
+            "text": "strategy,",
+            "startTime": 12.02,
+            "endTime": 12.56
+          },
+          {
+            "id": "w-30",
+            "text": "not",
+            "startTime": 12.82,
+            "endTime": 13.1
+          },
+          {
+            "id": "w-31",
+            "text": "just",
+            "startTime": 13.1,
+            "endTime": 13.36
+          },
+          {
+            "id": "w-32",
+            "text": "execution.",
+            "startTime": 13.36,
+            "endTime": 13.92
+          },
+          {
+            "id": "w-33",
+            "text": "But",
+            "startTime": 14.56,
+            "endTime": 14.8
+          },
+          {
+            "id": "w-34",
+            "text": "none",
+            "startTime": 14.8,
+            "endTime": 15.06
+          },
+          {
+            "id": "w-35",
+            "text": "of",
+            "startTime": 15.06,
+            "endTime": 15.22
+          },
+          {
+            "id": "w-36",
+            "text": "this",
+            "startTime": 15.22,
+            "endTime": 15.4
+          },
+          {
+            "id": "w-37",
+            "text": "matters",
+            "startTime": 15.4,
+            "endTime": 15.7
+          },
+          {
+            "id": "w-38",
+            "text": "if",
+            "startTime": 15.7,
+            "endTime": 15.98
+          },
+          {
+            "id": "w-39",
+            "text": "you're",
+            "startTime": 15.98,
+            "endTime": 16.16
+          },
+          {
+            "id": "w-40",
+            "text": "still",
+            "startTime": 16.16,
+            "endTime": 16.42
+          },
+          {
+            "id": "w-41",
+            "text": "drowning",
+            "startTime": 16.42,
+            "endTime": 16.8
+          },
+          {
+            "id": "w-42",
+            "text": "in",
+            "startTime": 16.8,
+            "endTime": 16.98
+          },
+          {
+            "id": "w-43",
+            "text": "data,",
+            "startTime": 16.98,
+            "endTime": 17.3
+          },
+          {
+            "id": "w-44",
+            "text": "which",
+            "startTime": 17.72,
+            "endTime": 17.86
+          },
+          {
+            "id": "w-45",
+            "text": "brings",
+            "startTime": 17.86,
+            "endTime": 18.08
+          },
+          {
+            "id": "w-46",
+            "text": "us",
+            "startTime": 18.08,
+            "endTime": 18.28
+          },
+          {
+            "id": "w-47",
+            "text": "to",
+            "startTime": 18.28,
+            "endTime": 18.52
+          },
+          {
+            "id": "w-48",
+            "text": "our",
+            "startTime": 18.52,
+            "endTime": 18.66
+          },
+          {
+            "id": "w-49",
+            "text": "next",
+            "startTime": 18.66,
+            "endTime": 18.88
+          },
+          {
+            "id": "w-50",
+            "text": "game",
+            "startTime": 18.88,
+            "endTime": 19.12
+          },
+          {
+            "id": "w-51",
+            "text": "changer.",
+            "startTime": 19.12,
+            "endTime": 19.44
+          }
+        ]
+      },
+      {
+        "sceneIndex": 1,
+        "text": "Next, stop guessing and start knowing. AI analyzes market trends, customer behavior, and sales data in seconds, providing actionable insights that would take a human weeks. This means smarter decisions, faster growth. But even with perfect data, you need seamless operations, and that's where our final category truly shines.",
+        "audioUrl": "/generated/ads/yt-1773698493801/vo-ch1.wav",
+        "durationSeconds": 23.171,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Next,",
+            "startTime": 0,
+            "endTime": 0.68
+          },
+          {
+            "id": "w-1",
+            "text": "stop",
+            "startTime": 0.96,
+            "endTime": 1.3
+          },
+          {
+            "id": "w-2",
+            "text": "guessing",
+            "startTime": 1.3,
+            "endTime": 1.56
+          },
+          {
+            "id": "w-3",
+            "text": "and",
+            "startTime": 1.56,
+            "endTime": 2.06
+          },
+          {
+            "id": "w-4",
+            "text": "start",
+            "startTime": 2.06,
+            "endTime": 2.36
+          },
+          {
+            "id": "w-5",
+            "text": "knowing.",
+            "startTime": 2.36,
+            "endTime": 2.78
+          },
+          {
+            "id": "w-6",
+            "text": "AI",
+            "startTime": 3.44,
+            "endTime": 3.7
+          },
+          {
+            "id": "w-7",
+            "text": "analyzes",
+            "startTime": 3.7,
+            "endTime": 4.44
+          },
+          {
+            "id": "w-8",
+            "text": "market",
+            "startTime": 4.44,
+            "endTime": 4.84
+          },
+          {
+            "id": "w-9",
+            "text": "trends,",
+            "startTime": 4.84,
+            "endTime": 5.14
+          },
+          {
+            "id": "w-10",
+            "text": "customer",
+            "startTime": 5.54,
+            "endTime": 5.88
+          },
+          {
+            "id": "w-11",
+            "text": "behavior,",
+            "startTime": 5.88,
+            "endTime": 6.4
+          },
+          {
+            "id": "w-12",
+            "text": "and",
+            "startTime": 6.7,
+            "endTime": 6.82
+          },
+          {
+            "id": "w-13",
+            "text": "sales",
+            "startTime": 6.82,
+            "endTime": 7.14
+          },
+          {
+            "id": "w-14",
+            "text": "data",
+            "startTime": 7.14,
+            "endTime": 7.52
+          },
+          {
+            "id": "w-15",
+            "text": "in",
+            "startTime": 7.52,
+            "endTime": 7.76
+          },
+          {
+            "id": "w-16",
+            "text": "seconds,",
+            "startTime": 7.76,
+            "endTime": 8.36
+          },
+          {
+            "id": "w-17",
+            "text": "providing",
+            "startTime": 8.76,
+            "endTime": 9.04
+          },
+          {
+            "id": "w-18",
+            "text": "actionable",
+            "startTime": 9.04,
+            "endTime": 9.72
+          },
+          {
+            "id": "w-19",
+            "text": "insights",
+            "startTime": 9.72,
+            "endTime": 10.2
+          },
+          {
+            "id": "w-20",
+            "text": "that",
+            "startTime": 10.2,
+            "endTime": 10.58
+          },
+          {
+            "id": "w-21",
+            "text": "would",
+            "startTime": 10.58,
+            "endTime": 10.7
+          },
+          {
+            "id": "w-22",
+            "text": "take",
+            "startTime": 10.7,
+            "endTime": 10.88
+          },
+          {
+            "id": "w-23",
+            "text": "a",
+            "startTime": 10.88,
+            "endTime": 11.04
+          },
+          {
+            "id": "w-24",
+            "text": "human",
+            "startTime": 11.04,
+            "endTime": 11.42
+          },
+          {
+            "id": "w-25",
+            "text": "weeks.",
+            "startTime": 11.42,
+            "endTime": 11.8
+          },
+          {
+            "id": "w-26",
+            "text": "This",
+            "startTime": 12.54,
+            "endTime": 12.86
+          },
+          {
+            "id": "w-27",
+            "text": "means",
+            "startTime": 12.86,
+            "endTime": 13.08
+          },
+          {
+            "id": "w-28",
+            "text": "smarter",
+            "startTime": 13.08,
+            "endTime": 13.56
+          },
+          {
+            "id": "w-29",
+            "text": "decisions,",
+            "startTime": 13.56,
+            "endTime": 14.12
+          },
+          {
+            "id": "w-30",
+            "text": "faster",
+            "startTime": 14.62,
+            "endTime": 14.96
+          },
+          {
+            "id": "w-31",
+            "text": "growth.",
+            "startTime": 14.96,
+            "endTime": 15.3
+          },
+          {
+            "id": "w-32",
+            "text": "But",
+            "startTime": 15.98,
+            "endTime": 16.22
+          },
+          {
+            "id": "w-33",
+            "text": "even",
+            "startTime": 16.22,
+            "endTime": 16.54
+          },
+          {
+            "id": "w-34",
+            "text": "with",
+            "startTime": 16.54,
+            "endTime": 16.74
+          },
+          {
+            "id": "w-35",
+            "text": "perfect",
+            "startTime": 16.74,
+            "endTime": 17.1
+          },
+          {
+            "id": "w-36",
+            "text": "data,",
+            "startTime": 17.1,
+            "endTime": 17.46
+          },
+          {
+            "id": "w-37",
+            "text": "you",
+            "startTime": 17.9,
+            "endTime": 17.98
+          },
+          {
+            "id": "w-38",
+            "text": "need",
+            "startTime": 17.98,
+            "endTime": 18.3
+          },
+          {
+            "id": "w-39",
+            "text": "seamless",
+            "startTime": 18.3,
+            "endTime": 18.76
+          },
+          {
+            "id": "w-40",
+            "text": "operations.",
+            "startTime": 18.76,
+            "endTime": 19.38
+          },
+          {
+            "id": "w-41",
+            "text": "And",
+            "startTime": 19.88,
+            "endTime": 20.08
+          },
+          {
+            "id": "w-42",
+            "text": "that's",
+            "startTime": 20.08,
+            "endTime": 20.52
+          },
+          {
+            "id": "w-43",
+            "text": "where",
+            "startTime": 20.52,
+            "endTime": 20.64
+          },
+          {
+            "id": "w-44",
+            "text": "our",
+            "startTime": 20.64,
+            "endTime": 20.8
+          },
+          {
+            "id": "w-45",
+            "text": "final",
+            "startTime": 20.8,
+            "endTime": 21.18
+          },
+          {
+            "id": "w-46",
+            "text": "category",
+            "startTime": 21.18,
+            "endTime": 21.72
+          },
+          {
+            "id": "w-47",
+            "text": "truly",
+            "startTime": 21.72,
+            "endTime": 22.32
+          },
+          {
+            "id": "w-48",
+            "text": "shines.",
+            "startTime": 22.32,
+            "endTime": 22.74
+          }
+        ]
+      },
+      {
+        "sceneIndex": 2,
+        "text": "Finally, supercharge your daily workflow. AI handles scheduling, customer support with chatbots, and automates repetitive tasks across your business. This is where you see the biggest time savings, freeing up your team for high-value work. Now you know the tools, but what's next?",
+        "audioUrl": "/generated/ads/yt-1773698493801/vo-ch2.wav",
+        "durationSeconds": 17.571,
+        "captions": [
+          {
+            "id": "w-0",
+            "text": "Finally,",
+            "startTime": 0,
+            "endTime": 0.72
+          },
+          {
+            "id": "w-1",
+            "text": "supercharge",
+            "startTime": 1.34,
+            "endTime": 1.86
+          },
+          {
+            "id": "w-2",
+            "text": "your",
+            "startTime": 1.86,
+            "endTime": 2.12
+          },
+          {
+            "id": "w-3",
+            "text": "daily",
+            "startTime": 2.12,
+            "endTime": 2.32
+          },
+          {
+            "id": "w-4",
+            "text": "workflow.",
+            "startTime": 2.32,
+            "endTime": 2.78
+          },
+          {
+            "id": "w-5",
+            "text": "AI",
+            "startTime": 3.38,
+            "endTime": 3.62
+          },
+          {
+            "id": "w-6",
+            "text": "handles",
+            "startTime": 3.62,
+            "endTime": 4.06
+          },
+          {
+            "id": "w-7",
+            "text": "scheduling,",
+            "startTime": 4.06,
+            "endTime": 4.6
+          },
+          {
+            "id": "w-8",
+            "text": "customer",
+            "startTime": 5,
+            "endTime": 5.28
+          },
+          {
+            "id": "w-9",
+            "text": "support",
+            "startTime": 5.28,
+            "endTime": 5.68
+          },
+          {
+            "id": "w-10",
+            "text": "with",
+            "startTime": 5.68,
+            "endTime": 5.94
+          },
+          {
+            "id": "w-11",
+            "text": "chatbots,",
+            "startTime": 5.94,
+            "endTime": 6.52
+          },
+          {
+            "id": "w-12",
+            "text": "and",
+            "startTime": 6.98,
+            "endTime": 7.14
+          },
+          {
+            "id": "w-13",
+            "text": "automates",
+            "startTime": 7.14,
+            "endTime": 7.7
+          },
+          {
+            "id": "w-14",
+            "text": "repetitive",
+            "startTime": 7.7,
+            "endTime": 8.2
+          },
+          {
+            "id": "w-15",
+            "text": "tasks",
+            "startTime": 8.2,
+            "endTime": 8.52
+          },
+          {
+            "id": "w-16",
+            "text": "across",
+            "startTime": 8.52,
+            "endTime": 8.92
+          },
+          {
+            "id": "w-17",
+            "text": "your",
+            "startTime": 8.92,
+            "endTime": 9.14
+          },
+          {
+            "id": "w-18",
+            "text": "business.",
+            "startTime": 9.14,
+            "endTime": 9.44
+          },
+          {
+            "id": "w-19",
+            "text": "This",
+            "startTime": 9.98,
+            "endTime": 10.24
+          },
+          {
+            "id": "w-20",
+            "text": "is",
+            "startTime": 10.24,
+            "endTime": 10.4
+          },
+          {
+            "id": "w-21",
+            "text": "where",
+            "startTime": 10.4,
+            "endTime": 10.58
+          },
+          {
+            "id": "w-22",
+            "text": "you",
+            "startTime": 10.58,
+            "endTime": 10.72
+          },
+          {
+            "id": "w-23",
+            "text": "see",
+            "startTime": 10.72,
+            "endTime": 10.92
+          },
+          {
+            "id": "w-24",
+            "text": "the",
+            "startTime": 10.92,
+            "endTime": 11.12
+          },
+          {
+            "id": "w-25",
+            "text": "biggest",
+            "startTime": 11.12,
+            "endTime": 11.52
+          },
+          {
+            "id": "w-26",
+            "text": "time",
+            "startTime": 11.52,
+            "endTime": 11.86
+          },
+          {
+            "id": "w-27",
+            "text": "savings,",
+            "startTime": 11.86,
+            "endTime": 12.26
+          },
+          {
+            "id": "w-28",
+            "text": "freeing",
+            "startTime": 12.74,
+            "endTime": 13.02
+          },
+          {
+            "id": "w-29",
+            "text": "up",
+            "startTime": 13.02,
+            "endTime": 13.1
+          },
+          {
+            "id": "w-30",
+            "text": "your",
+            "startTime": 13.1,
+            "endTime": 13.24
+          },
+          {
+            "id": "w-31",
+            "text": "team",
+            "startTime": 13.24,
+            "endTime": 13.48
+          },
+          {
+            "id": "w-32",
+            "text": "for",
+            "startTime": 13.48,
+            "endTime": 13.74
+          },
+          {
+            "id": "w-33",
+            "text": "high",
+            "startTime": 13.74,
+            "endTime": 14.02
+          },
+          {
+            "id": "w-34",
+            "text": "-value",
+            "startTime": 14.02,
+            "endTime": 14.24
+          },
+          {
+            "id": "w-35",
+            "text": "work.",
+            "startTime": 14.24,
+            "endTime": 14.62
+          },
+          {
+            "id": "w-36",
+            "text": "Now",
+            "startTime": 15.12,
+            "endTime": 15.48
+          },
+          {
+            "id": "w-37",
+            "text": "you",
+            "startTime": 15.48,
+            "endTime": 15.66
+          },
+          {
+            "id": "w-38",
+            "text": "know",
+            "startTime": 15.66,
+            "endTime": 15.76
+          },
+          {
+            "id": "w-39",
+            "text": "the",
+            "startTime": 15.76,
+            "endTime": 15.88
+          },
+          {
+            "id": "w-40",
+            "text": "tools,",
+            "startTime": 15.88,
+            "endTime": 16.18
+          },
+          {
+            "id": "w-41",
+            "text": "but",
+            "startTime": 16.54,
+            "endTime": 16.64
+          },
+          {
+            "id": "w-42",
+            "text": "what's",
+            "startTime": 16.64,
+            "endTime": 16.9
+          },
+          {
+            "id": "w-43",
+            "text": "next?",
+            "startTime": 16.9,
+            "endTime": 17.08
+          }
+        ]
+      }
+    ],
+    "backgroundMusicVolume": 0.15,
+    "intro": {
+      "channelName": "AI for Small Business",
+      "videoTitle": "5 AI Tools: 80% of Tasks Gone by 2027",
+      "subtitle": "Small Business Automation Game-Changers",
+      "hookText": "You're spending hours on repetitive tasks. Imagine getting 80% of that time back by 2027. This isn't hype; it's a strategic move. I'm showing you the exact 5 AI tools making it happen, starting right now.",
+      "durationSeconds": 19,
+      "hookAudioUrl": "/generated/ads/yt-1773698493801/vo-ch98.wav",
+      "hookAudioDuration": 15.211
+    },
+    "outro": {
+      "channelName": "AI for Small Business",
+      "ctaText": "Don't let these insights sit there. If you're ready to actually implement these tools, watch our deep dive on 'AI Workflow Automation' next. Your future self will thank you for taking action.",
+      "ctaAudioUrl": "/generated/ads/yt-1773698493801/vo-ch99.wav",
+      "ctaDurationSeconds": 11.891,
+      "durationSeconds": 13
+    },
+    "chapters": [
+      {
+        "title": "AI for Content & Communication",
+        "startTime": 19
+      },
+      {
+        "title": "AI for Data & Decisions",
+        "startTime": 40.811
+      },
+      {
+        "title": "AI for Operations & Automation",
+        "startTime": 65.982
+      }
+    ],
+    "lowerThird": {
+      "channelName": "AI for Small Business",
+      "topic": "5 AI Tools: 80% of Tasks Gone by 2027"
+    },
+    "motionGraphics": [
+      {
+        "variant": "stat",
+        "statValue": "73%",
+        "statLabel": "of businesses save time with AI content",
+        "title": "AI Impact",
+        "position": "right",
+        "offsetSeconds": 2,
+        "duration": 3,
+        "startTime": 23
+      },
+      {
+        "variant": "key-point",
+        "title": "Automate Outreach",
+        "icon": "\u2709\ufe0f",
+        "position": "right",
+        "offsetSeconds": 6,
+        "duration": 3,
+        "startTime": 27
+      },
+      {
+        "variant": "comparison",
+        "title": "Content Creation Speed",
+        "beforeText": "Manual: Hours",
+        "afterText": "AI-Assisted: Minutes",
+        "position": "right",
+        "offsetSeconds": 10,
+        "duration": 3.5,
+        "startTime": 31
+      },
+      {
+        "variant": "bar-chart",
+        "title": "Decision-Making Speed",
+        "chartData": [
+          {
+            "label": "Manual",
+            "value": 10
+          },
+          {
+            "label": "AI",
+            "value": 90
+          }
+        ],
+        "chartDirection": "bars",
+        "valuePrefix": "",
+        "valueSuffix": "% faster",
+        "position": "right",
+        "offsetSeconds": 2,
+        "duration": 3.5,
+        "startTime": 44.811
+      },
+      {
+        "variant": "checklist",
+        "title": "AI for Insight",
+        "items": [
+          "Market Trends",
+          "Customer Behavior",
+          "Sales Forecasting"
+        ],
+        "position": "right",
+        "offsetSeconds": 6,
+        "duration": 4,
+        "startTime": 48.811
+      },
+      {
+        "variant": "animated-text",
+        "title": "Strategic Edge",
+        "textAnimation": "scale-pop",
+        "position": "right",
+        "offsetSeconds": 10.5,
+        "duration": 3,
+        "startTime": 53.311
+      },
+      {
+        "variant": "process-steps",
+        "title": "Automate Core Workflows",
+        "items": [
+          "Scheduling",
+          "Support",
+          "Task Routing"
+        ],
+        "position": "right",
+        "offsetSeconds": 2,
+        "duration": 4,
+        "startTime": 69.982
+      },
+      {
+        "variant": "glow-text",
+        "title": "80% Time Saved",
+        "glowVariant": "electric",
+        "position": "right",
+        "offsetSeconds": 6.5,
+        "duration": 3,
+        "startTime": 74.482
+      },
+      {
+        "variant": "icon-label",
+        "title": "24/7 Customer Chat",
+        "icon": "\ud83e\udd16",
+        "position": "right",
+        "offsetSeconds": 10,
+        "duration": 3,
+        "startTime": 77.982
+      }
+    ],
+    "transitionType": "zoomBlur",
+    "transitionDurationFrames": 20,
+    "ambientEffects": {
+      "filmGrain": {
+        "enabled": true,
+        "variant": "fine",
+        "intensity": 0.2
+      },
+      "particles": {
+        "enabled": true,
+        "variant": "float",
+        "color": "white",
+        "count": 40,
+        "opacity": 0.3
+      }
+    }
+  }
+}

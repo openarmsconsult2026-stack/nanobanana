@@ -1,0 +1,81 @@
+{
+  "seriesId": "ai-showdowns",
+  "seriesName": "AI Tool Showdowns",
+  "playlistName": "AI Tool Showdowns \u2014 Tested & Ranked (2026)",
+  "playlistId": "PL76bTGXnirXQ9iplbZm5jrz9Es3ASP7wS",
+  "accentColor": "#1E90FF",
+  "icon": "\ud83e\udd16",
+  "channelName": "AI for Small Business",
+  "categoryId": "28",
+  "defaultTags": [
+    "AI tools",
+    "AI comparison",
+    "best AI tools 2026",
+    "ChatGPT vs Gemini",
+    "AI for business"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "topic": "ChatGPT Plus ($20) vs Gemini Advanced ($20) vs Claude Pro ($20) \u2014 We Tested All 3 for Business Tasks",
+      "status": "posted",
+      "postedAt": "2026-03-22T17:36:57.952639",
+      "projectId": "yt-1774215125500",
+      "url": "https://www.youtube.com/watch?v=rPNa7PqMwvY"
+    },
+    {
+      "episode": 2,
+      "topic": "5 AI Tools That Replace a $5,000/Month Employee \u2014 Jasper, Tidio, Zapier, Descript, and Canva Tested",
+      "status": "posted",
+      "postedAt": "2026-03-22T17:56:13.112868",
+      "projectId": "yt-1774216300319",
+      "url": "https://www.youtube.com/watch?v=2FaWj9-cYwQ"
+    },
+    {
+      "episode": 3,
+      "topic": "Best Free AI Tools in 2026 \u2014 ChatGPT Free vs Gemini Free vs Perplexity vs Microsoft Copilot Ranked",
+      "status": "posted",
+      "postedAt": "2026-03-30T10:08:12.400696",
+      "projectId": "yt-1774879206400",
+      "url": "https://www.youtube.com/watch?v=R2Thq4v8-v8"
+    },
+    {
+      "episode": 4,
+      "topic": "Midjourney ($10/mo) vs DALL-E 3 (Free) vs Imagen 4 ($0.02) vs Flux \u2014 AI Image Generators Ranked",
+      "status": "posted",
+      "postedAt": "2026-04-03T10:08:58.618905",
+      "projectId": "yt-1775224807025",
+      "url": "https://www.youtube.com/watch?v=F6n_bBvI9oM"
+    },
+    {
+      "episode": 5,
+      "topic": "We Built a Full Marketing Plan Using Only ChatGPT, Canva, and Mailchimp \u2014 Here's What Happened",
+      "status": "pending"
+    },
+    {
+      "episode": 6,
+      "topic": "Reclaim AI ($8/mo) vs Motion ($19/mo) vs Clockwise (Free) \u2014 Best AI Calendar Tool in 2026",
+      "status": "pending"
+    },
+    {
+      "episode": 7,
+      "topic": "7 Hidden AI Tools in 2026 \u2014 Gamma, Heygen, ElevenLabs, Fireflies, Otter, Suno, and Luma",
+      "status": "pending"
+    },
+    {
+      "episode": 8,
+      "topic": "Build a Full AI Workflow with Zapier, Make, ChatGPT, and Google Sheets \u2014 Step by Step",
+      "status": "pending"
+    },
+    {
+      "episode": 9,
+      "topic": "AI Customer Service Bots Ranked \u2014 Tidio vs Intercom vs Drift vs Zendesk vs ChatBot.com",
+      "status": "pending"
+    },
+    {
+      "episode": 10,
+      "topic": "The Only 7 AI Tools You Need in 2026 \u2014 ChatGPT, Canva, Zapier, Descript, Notion AI, Perplexity, and Loom",
+      "status": "pending"
+    }
+  ]
+}

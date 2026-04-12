@@ -1,0 +1,88 @@
+{
+  "timeline": {
+    "version": 1,
+    "totalDuration": 30,
+    "framesPerSecond": 30,
+    "tracks": [
+      {
+        "id": "track-video",
+        "type": "video",
+        "label": "Video",
+        "clips": [
+          {
+            "id": "clip-0",
+            "sceneIndex": 0,
+            "trackId": "track-video",
+            "startTime": 6,
+            "endTime": 14,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Why AI Matters",
+            "color": "#0891b2"
+          },
+          {
+            "id": "clip-1",
+            "sceneIndex": 1,
+            "trackId": "track-video",
+            "startTime": 16,
+            "endTime": 25,
+            "trimIn": 0,
+            "trimOut": 0,
+            "label": "Getting Started",
+            "color": "#06d6a0"
+          }
+        ],
+        "muted": false,
+        "volume": 1
+      },
+      {
+        "id": "track-audio-vo",
+        "type": "audio-vo",
+        "label": "Voiceover",
+        "clips": [],
+        "muted": false,
+        "volume": 1
+      }
+    ],
+    "voiceoverScripts": [],
+    "intro": {
+      "channelName": "AI for Small Business",
+      "videoTitle": "5 AI Tools That Will Save You 10 Hours a Week",
+      "subtitle": "Episode 1 — The Automation Starter Kit",
+      "durationSeconds": 4
+    },
+    "outro": {
+      "channelName": "AI for Small Business",
+      "nextVideoTitle": "How to Automate Your Email Marketing with AI",
+      "durationSeconds": 5
+    },
+    "chapters": [
+      { "title": "Why AI Matters for Small Business", "startTime": 4 },
+      { "title": "Getting Started with Automation", "startTime": 14 }
+    ],
+    "lowerThird": {
+      "channelName": "AI for Small Business",
+      "topic": "AI Automation Tools"
+    },
+    "textOverlays": [
+      {
+        "text": "73% of small businesses will adopt AI by 2027",
+        "variant": "stat-callout",
+        "position": "center",
+        "animationStyle": "spring-in",
+        "startTime": 8,
+        "duration": 4
+      },
+      {
+        "text": ["ChatGPT for customer support", "Zapier for workflow automation", "Canva AI for design", "QuickBooks AI for bookkeeping"],
+        "variant": "bullet-list",
+        "position": "top-left",
+        "animationStyle": "slide-left",
+        "startTime": 18,
+        "duration": 5
+      }
+    ],
+    "transitionType": "fadeBlack",
+    "transitionDurationFrames": 20
+  }
+}
